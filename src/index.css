@@ -282,6 +282,15 @@ body {
   display: none;
 }
 
+.btn-nav:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(31, 128, 120, 0.4);
+}
+
+.btn-nav::after {
+  display: none;
+}
+
 /* === PAGE TRANSITION === */
 .route-page {
   animation: pageSlideIn 0.55s cubic-bezier(0.22, 1, 0.36, 1);

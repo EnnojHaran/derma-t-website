@@ -94,36 +94,79 @@ export const roles = [
     title: 'Co-Founders',
     count: 2,
     text: 'Vision & Leadership: Sarah and Rojan lead our strategic direction and overall mission.',
+    members: [
+      { name: 'Sarah', image: '/team/sarah-kashfia.JPG' },
+      { name: 'Rojan', image: '/team/rojan-kashani.JPG' },
+    ],
   },
   {
     title: 'Outreach Coordinators',
     count: 2,
     text: 'Community & Partnerships: Ashley and Hasti build relationships and plan community initiatives.',
+    members: [
+      { name: 'Ashley', image: '/team/ashley-xiong.JPG' },
+      { name: 'Hasti', image: '/team/hasti-esfandiari.JPG' },
+    ],
   },
   {
     title: 'Event Coordinators',
     count: 2,
     text: 'Workshops & Logistics: Rayyan and Kiana organize speakers, events, and operational details.',
+    members: [
+      { name: 'Rayyan', image: '/team/rayyan-nayeem.JPG' },
+      { name: 'Kiana', image: '/team/kiana-rahgozar.JPG' },
+    ],
   },
   {
     title: 'Content Managers',
     count: 2,
     text: 'Resources & Social Content: Prisha and Benjamin create educational materials and social posts.',
+    members: [
+      { name: 'Prisha', image: '/team/prisha-kanabar.JPG' },
+      { name: 'Benjamin', image: '/team/benjamin-fung.JPG' },
+    ],
   },
   {
     title: 'Finance Manager',
     count: 1,
     text: 'Budget & Funding: Chloe manages finances and fundraising efforts.',
+    members: [
+      { name: 'Chloe', image: '/team/chloe-young.JPG' },
+    ],
   },
   {
     title: 'Web Managers',
     count: 2,
     text: 'Platform & Accessibility: Ennoj and Kyan maintain our digital presence and website.',
+    members: [
+      { name: 'Ennoj', image: '/team/ennoj-haran.JPG' },
+      { name: 'Kyan', image: '/team/kyan-perera.jpg', imagePosition: 'center 65%' },
+    ],
   },
   {
     title: 'Head of D&I',
     count: 1,
     text: 'Inclusive Skin Health: Salma ensures our content and initiatives are inclusive for all.',
+    members: [
+      { name: 'Salma', image: '/team/salma-afifi.JPG' },
+    ],
+  },
+  {
+    title: 'Social Media Researcher',
+    count: 1,
+    text: 'Trends & Insights: Farah Abdelhamid researches skin health trends and social media engagement.',
+    members: [
+      { name: 'Farah Abdelhamid', image: '/team/farah-abdelhamid.png' },
+    ],
+  },
+  {
+    title: 'First-year Interns',
+    count: 2,
+    text: 'Emerging Leaders: Lisa Hasku and Zahid Ahmed support club operations, outreach, and events.',
+    members: [
+      { name: 'Lisa Hasku', image: '/team/lisa-hasku.jpeg' },
+      { name: 'Zahid Ahmed', image: '/team/zahid-ahmed.jpeg' },
+    ],
   },
 ]
 

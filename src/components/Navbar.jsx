@@ -32,7 +32,9 @@ export default function Navbar() {
               </NavLink>
             ))}
             <NavLink to="/contact" className="btn-nav">
-              Join Us
+              <span style={{ display: 'inline-block', transform: 'translateY(-2px)' }}>
+                Join Us
+              </span>
             </NavLink>
           </div>
         </div>
